@@ -19,7 +19,7 @@ export default function AdminHomepage({ user }) {
   const [toast, setToast] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/homepage')
+    fetch('https://dance-school-oye7.onrender.com/api/homepage')
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) {
@@ -45,7 +45,7 @@ export default function AdminHomepage({ user }) {
     const token = localStorage.getItem('djd_token');
 
     try {
-      const res = await fetch('http://localhost:5000/api/homepage', {
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/homepage', {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

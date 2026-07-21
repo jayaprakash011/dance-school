@@ -14,10 +14,10 @@ export default function AdminDashboard({ user }) {
     async function loadStats() {
       try {
         const [resE, resC, resI, resG] = await Promise.all([
-          fetch('http://localhost:5000/api/events').then((r) => r.json()),
-          fetch('http://localhost:5000/api/classes').then((r) => r.json()),
-          fetch('http://localhost:5000/api/instructors').then((r) => r.json()),
-          fetch('http://localhost:5000/api/gallery').then((r) => r.json()),
+          fetch('https://dance-school-oye7.onrender.com/api/events').then((r) => r.json()),
+          fetch('https://dance-school-oye7.onrender.com/api/classes').then((r) => r.json()),
+          fetch('https://dance-school-oye7.onrender.com/api/instructors').then((r) => r.json()),
+          fetch('https://dance-school-oye7.onrender.com/api/gallery').then((r) => r.json()),
         ]);
 
         setStats({

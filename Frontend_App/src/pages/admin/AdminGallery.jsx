@@ -22,7 +22,7 @@ export default function AdminGallery({ user }) {
   const fetchGallery = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/gallery');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/gallery');
       const data = await res.json();
       if (data.success) {
         setGallery(data.data || []);
@@ -50,7 +50,7 @@ export default function AdminGallery({ user }) {
     const token = localStorage.getItem('djd_token');
 
     try {
-      const res = await fetch('http://localhost:5000/api/gallery', {
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/gallery', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -85,7 +85,7 @@ export default function AdminGallery({ user }) {
     const token = localStorage.getItem('djd_token');
 
     try {
-      const res = await fetch(`http://localhost:5000/api/gallery/${deleteModal.item._id}`, {
+      const res = await fetch(`https://dance-school-oye7.onrender.com/api/gallery/${deleteModal.item._id}`, {
         method: 'DELETE',
         headers: { Authorization: `Bearer ${token}` },
       });

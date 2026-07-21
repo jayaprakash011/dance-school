@@ -10,13 +10,13 @@ export default function Home({ user }) {
 
   useEffect(() => {
     // Fetch homepage dynamic content
-    fetch('http://localhost:5000/api/homepage')
+    fetch('https://dance-school-oye7.onrender.com/api/homepage')
       .then((res) => res.json())
       .then((data) => { if (data.success) setHomepage(data.data); })
       .catch((err) => console.error(err));
 
     // Fetch schedule
-    fetch('http://localhost:5000/api/schedule')
+    fetch('https://dance-school-oye7.onrender.com/api/schedule')
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data.length > 0) setSchedule(data.data);
@@ -29,10 +29,10 @@ export default function Home({ user }) {
           ]);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
 
     // Fetch gallery images
-    fetch('http://localhost:5000/api/gallery')
+    fetch('https://dance-school-oye7.onrender.com/api/gallery')
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data.length > 0) setGalleryImages(data.data.slice(0, 3));
@@ -44,7 +44,7 @@ export default function Home({ user }) {
           ]);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, []);
 
   return (

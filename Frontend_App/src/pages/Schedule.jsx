@@ -10,7 +10,7 @@ export default function Schedule({ user }) {
   const fetchSchedule = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/schedule');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/schedule');
       const data = await res.json();
       if (data.success) {
         setSchedule(data.data || []);

@@ -12,7 +12,7 @@ export default function Contact({ user }) {
   const fetchContact = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/contact');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/contact');
       const data = await res.json();
       if (data.success) {
         setContact(data.data || null);

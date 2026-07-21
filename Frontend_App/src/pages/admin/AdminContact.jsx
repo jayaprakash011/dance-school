@@ -18,7 +18,7 @@ export default function AdminContact({ user }) {
   const [toast, setToast] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/contact')
+    fetch('https://dance-school-oye7.onrender.com/api/contact')
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data) {
@@ -55,7 +55,7 @@ export default function AdminContact({ user }) {
     };
 
     try {
-      const res = await fetch('http://localhost:5000/api/contact', {
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/contact', {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

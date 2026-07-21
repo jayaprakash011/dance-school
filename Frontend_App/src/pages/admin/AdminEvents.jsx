@@ -32,7 +32,7 @@ export default function AdminEvents({ user }) {
   const fetchEvents = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/events');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/events');
       const data = await res.json();
       if (data.success) {
         setEvents(data.data || []);
@@ -98,8 +98,8 @@ export default function AdminEvents({ user }) {
 
     try {
       const url = isEditing
-        ? `http://localhost:5000/api/events/${form._id}`
-        : 'http://localhost:5000/api/events';
+        ? `https://dance-school-oye7.onrender.com/api/events/${form._id}`
+        : 'https://dance-school-oye7.onrender.com/api/events';
       const method = isEditing ? 'PUT' : 'POST';
 
       const res = await fetch(url, {
@@ -137,7 +137,7 @@ export default function AdminEvents({ user }) {
     const token = localStorage.getItem('djd_token');
 
     try {
-      const res = await fetch(`http://localhost:5000/api/events/${deleteModal.item._id}`, {
+      const res = await fetch(`https://dance-school-oye7.onrender.com/api/events/${deleteModal.item._id}`, {
         method: 'DELETE',
         headers: { Authorization: `Bearer ${token}` },
       });

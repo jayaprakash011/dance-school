@@ -73,7 +73,7 @@ export default function SignUp() {
     setIsLoading(true);
 
     try {
-      const response = await fetch('http://localhost:5000/api/auth/register', {
+      const response = await fetch('https://dance-school-oye7.onrender.com/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -194,9 +194,8 @@ export default function SignUp() {
                 <input
                   type="password"
                   id="password"
-                  className={`form-control ${
-                    errors.password ? 'is-invalid' : formData.password ? 'is-valid' : ''
-                  }`}
+                  className={`form-control ${errors.password ? 'is-invalid' : formData.password ? 'is-valid' : ''
+                    }`}
                   placeholder="••••••••"
                   value={formData.password}
                   onChange={handleChange}
@@ -211,9 +210,8 @@ export default function SignUp() {
                 <input
                   type="password"
                   id="confirmPassword"
-                  className={`form-control ${
-                    errors.confirmPassword ? 'is-invalid' : formData.confirmPassword ? 'is-valid' : ''
-                  }`}
+                  className={`form-control ${errors.confirmPassword ? 'is-invalid' : formData.confirmPassword ? 'is-valid' : ''
+                    }`}
                   placeholder="••••••••"
                   value={formData.confirmPassword}
                   onChange={handleChange}

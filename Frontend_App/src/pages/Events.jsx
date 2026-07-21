@@ -10,7 +10,7 @@ export default function Events({ user }) {
   const fetchEvents = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/events');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/events');
       const data = await res.json();
       if (data.success) {
         setEvents(data.data || []);

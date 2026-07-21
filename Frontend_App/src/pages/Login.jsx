@@ -57,7 +57,7 @@ export default function Login({ onLogin }) {
     setIsLoading(true);
 
     try {
-      const response = await fetch('http://localhost:5000/api/auth/login', {
+      const response = await fetch('https://dance-school-oye7.onrender.com/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -102,7 +102,7 @@ export default function Login({ onLogin }) {
       console.error('Login error:', err);
       setAlert({
         type: 'danger',
-        message: 'Could not connect to backend server. Please make sure the server is running on http://localhost:5000',
+        message: 'Could not connect to backend server. Please make sure the server is running on https://dance-school-oye7.onrender.com',
       });
     } finally {
       setIsLoading(false);
@@ -163,9 +163,8 @@ export default function Login({ onLogin }) {
               <input
                 type="email"
                 id="email"
-                className={`form-control form-control-lg ${
-                  errors.email ? 'is-invalid' : formData.email ? 'is-valid' : ''
-                }`}
+                className={`form-control form-control-lg ${errors.email ? 'is-invalid' : formData.email ? 'is-valid' : ''
+                  }`}
                 placeholder={role === 'Admin' ? 'admin@djdclub.com' : 'user@djdclub.com'}
                 value={formData.email}
                 onChange={handleChange}
@@ -180,9 +179,8 @@ export default function Login({ onLogin }) {
               <input
                 type="password"
                 id="password"
-                className={`form-control form-control-lg ${
-                  errors.password ? 'is-invalid' : formData.password ? 'is-valid' : ''
-                }`}
+                className={`form-control form-control-lg ${errors.password ? 'is-invalid' : formData.password ? 'is-valid' : ''
+                  }`}
                 placeholder="••••••••"
                 value={formData.password}
                 onChange={handleChange}

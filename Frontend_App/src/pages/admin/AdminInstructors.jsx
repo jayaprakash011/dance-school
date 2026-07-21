@@ -32,7 +32,7 @@ export default function AdminInstructors({ user }) {
   const fetchInstructors = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/instructors');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/instructors');
       const data = await res.json();
       if (data.success) {
         setInstructors(data.data || []);
@@ -112,8 +112,8 @@ export default function AdminInstructors({ user }) {
 
     try {
       const url = isEditing
-        ? `http://localhost:5000/api/instructors/${form._id}`
-        : 'http://localhost:5000/api/instructors';
+        ? `https://dance-school-oye7.onrender.com/api/instructors/${form._id}`
+        : 'https://dance-school-oye7.onrender.com/api/instructors';
       const method = isEditing ? 'PUT' : 'POST';
 
       const res = await fetch(url, {
@@ -151,7 +151,7 @@ export default function AdminInstructors({ user }) {
     const token = localStorage.getItem('djd_token');
 
     try {
-      const res = await fetch(`http://localhost:5000/api/instructors/${deleteModal.item._id}`, {
+      const res = await fetch(`https://dance-school-oye7.onrender.com/api/instructors/${deleteModal.item._id}`, {
         method: 'DELETE',
         headers: { Authorization: `Bearer ${token}` },
       });

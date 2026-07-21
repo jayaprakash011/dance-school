@@ -9,12 +9,12 @@ export default function About({ user }) {
   const isAdmin = user && user.role === 'Admin';
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/about')
+    fetch('https://dance-school-oye7.onrender.com/api/about')
       .then((res) => res.json())
       .then((data) => { if (data.success) setAbout(data.data); })
       .catch((err) => console.error(err));
 
-    fetch('http://localhost:5000/api/instructors')
+    fetch('https://dance-school-oye7.onrender.com/api/instructors')
       .then((res) => res.json())
       .then((data) => {
         if (data.success && data.data.length > 0) setTrainers(data.data);
@@ -38,7 +38,7 @@ export default function About({ user }) {
           ]);
         }
       })
-      .catch(() => {})
+      .catch(() => { })
       .finally(() => setLoading(false));
   }, []);
 

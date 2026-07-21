@@ -11,7 +11,7 @@ export default function Classes({ user }) {
   const fetchClasses = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/classes');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/classes');
       const data = await res.json();
       if (data.success) {
         setClasses(data.data || []);

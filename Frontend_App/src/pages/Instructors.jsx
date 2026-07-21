@@ -10,7 +10,7 @@ export default function Instructors({ user }) {
   const fetchInstructors = async () => {
     try {
       setLoading(true);
-      const res = await fetch('http://localhost:5000/api/instructors');
+      const res = await fetch('https://dance-school-oye7.onrender.com/api/instructors');
       const data = await res.json();
       if (data.success) {
         setInstructors(data.data || []);
