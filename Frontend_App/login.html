@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJD Club - Login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">DJD Club</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sign.html">Sign Up</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="terms.html">Terms</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="privacy.html">Privacy Policy</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+
+    <div class="row bg-white shadow-lg rounded overflow-hidden">
+
+        <div class="col-md-6 p-5">
+
+            <h2 class="fw-bold mb-4">Welcome Back!</h2>
+            <p class="text-muted mb-4">
+                Login to continue your dance journey with DJD Club.
+            </p>
+
+            <div id="loginAlert" class="alert d-none mb-4" role="alert"></div>
+
+            <!-- Role Selector Segmented Toggle -->
+            <div className="mb-4" style="margin-bottom: 1.5rem;">
+                <label class="form-label fw-semibold text-secondary d-block mb-2">Select Login Role</label>
+                <div class="btn-group w-100 p-1 bg-light rounded-pill border" role="group" id="roleToggleGroup">
+                    <button type="button" class="btn rounded-pill fw-bold py-2 btn-primary text-white" id="roleUserBtn">
+                        <i class="bi bi-person-fill me-1"></i> User Role
+                    </button>
+                    <button type="button" class="btn rounded-pill fw-bold py-2 btn-light text-muted" id="roleAdminBtn">
+                        <i class="bi bi-shield-lock-fill me-1"></i> Admin Role
+                    </button>
+                </div>
+                <div class="text-center mt-2">
+                    <small class="text-muted" id="roleHelpText">👤 Default User: user@djdclub.com / user123</small>
+                </div>
+            </div>
+
+            <form id="loginForm" novalidate>
+
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="Enter your email">
+                    <div class="invalid-feedback" id="emailFeedback">
+                        Please enter a valid email address.
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" id="password" class="form-control" placeholder="Enter your password">
+                    <div class="invalid-feedback" id="passwordFeedback">
+                        Password must be at least 6 characters long.
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="remember">
+                        <label class="form-check-label" for="remember">
+                            Remember Me
+                        </label>
+                    </div>
+
+                    <a href="#" class="text-decoration-none">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                    Login
+                </button>
+
+                <div class="text-center mt-4">
+                    <p>
+                        Don't have an account?
+                        <a href="sign.html">Sign Up</a>
+                    </p>
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="col-md-6 bg-primary text-white d-flex flex-column justify-content-center align-items-center p-5">
+
+            <img src="sty2.webp" class="img-fluid rounded-circle shadow mb-4" width="220" alt="Dance">
+
+            <h2 class="fw-bold">DJD Dance Club</h2>
+
+            <p class="text-center mt-3">
+                Learn, Perform, and Shine with our professional dance academy.
+                Join exciting dance sessions and events today!
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">
+        &copy; 2026 DJD Club. All Rights Reserved. | 
+        <a href="privacy.html" class="text-white-50 text-decoration-none mx-2">Privacy Policy</a> | 
+        <a href="terms.html" class="text-white-50 text-decoration-none mx-2">Terms & Conditions</a>
+    </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="login.js"></script>
+
+</body>
+</html>
